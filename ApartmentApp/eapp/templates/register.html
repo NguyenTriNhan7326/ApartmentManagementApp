@@ -1,10 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends 'layouts/base.html' %}
 
-</body>
-</html>
+{% block tittle %} Đăng ký {% endblock %}
+
+{% block content %}
+<section class="container bg-apt-light mt-2 p-3 rounded">
+    <h1 class="text text-center text-info mt-2">ĐĂNG KÝ</h1>
+    <form method="post" action="">
+      <div class="mb-3 mt-3">
+        <label for="name" class="form-label">Họ tên:</label>
+        <input type="text" class="form-control" id="name" placeholder="Họ tên" name="name" required>
+      </div>
+      <div class="mb-3 mt-3">
+        <label for="username" class="form-label">Tên đăng nhập:</label>
+        <input type="text" class="form-control" id="username" placeholder="Tên đăng nhập" name="username" required>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Mật khẩu:</label>
+        <input type="password" class="form-control" id="password" placeholder="Mật khẩu" name="password" required>
+      </div>
+        <div class="mb-3">
+        <label for="confirm" class="form-label">Xác nhận mật khẩu:</label>
+        <input type="password" class="form-control" id="confirm" placeholder="Xác nhận mật khẩu" name="confirm" required>
+      </div>
+        <div class="mb-3">
+        <label for="avatar">Ảnh đại diện</label>
+        <input type="file" class="form-control" id="avatar" name="avatar">
+      </div>
+      <button type="submit" class="btn btn-primary">Đăng ký</button>
+    </form>
+</section>
+{% endblock %}

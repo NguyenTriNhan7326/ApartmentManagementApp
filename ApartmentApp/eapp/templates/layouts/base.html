@@ -26,6 +26,10 @@
 .bg-apt {
     background: linear-gradient(135deg, #1d5ca8 0%, #1793b0 55%, #1cb69d 100%);
 }
+
+.bg-apt-light{
+    background: linear-gradient(135deg, #e8eff6 0%, #e8f4f7 55%, #e8f8f5 100%);
+}
 </style>
 </head>
 <body>
@@ -33,9 +37,7 @@
         {% include 'layouts/header.html'%}
     {% endblock %}
 
-    {% block content %}
-        {% include 'index.html'%}
-    {% endblock %}
+    {% block content %}{% endblock %}
 </body>
 {% block footer %}
     {% include 'layouts/footer.html'%}

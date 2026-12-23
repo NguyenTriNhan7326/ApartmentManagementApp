@@ -1,22 +1,26 @@
-<nav class="navbar navbar-expand-sm bg-white navbar-white">
+<nav class="navbar navbar-expand-sm bg-white navbar-white border-bottom">
   <div class="container-fluid">
     <ul class="navbar-nav">
       <li class="nav-item">
-        <a class="navbar-brand" href="#">
+        <a class="navbar-brand" href="/">
       <img src="https://res.cloudinary.com/wlpnkbtg/image/upload/v1797650296/Gemini_Generated_Image_00daf3cf39e6be8d.png"
            alt="Logo header" style="width:40px;"></a>
       </li>
-        {% for t in type %}
+        {% for t in types %}
             <li class="nav-item">
-            <a class="nav-link" href="#">{{ t }}</a>
+            <a class="nav-link" href="?type_id={{ t.id }}">{{ t }}</a>
              </li>
         {% endfor %}
      <li class="nav-item">
-        <a class="nav-link text-apt" href="#">Đăng nhập</a>
+        <a class="nav-link text-apt" href="/login">Đăng nhập</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link text-apt" href="#">Đăng ký</a>
+        <a class="nav-link text-apt" href="/register">Đăng ký</a>
       </li>
     </ul>
+      <form method="get" action="/" class="d-flex">
+    <input class="form-control me-2" type="text" placeholder="Tìm phòng" name="kw">
+    <button class="btn btn-primary" type="submit">Tìm</button>
+  </form>
   </div>
 </nav>
